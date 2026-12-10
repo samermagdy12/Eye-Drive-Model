@@ -1,0 +1,11 @@
+# Tip: run `pip freeze` in the environment you trained in and pin exact versions here.
+numpy
+opencv-python
+mediapipe
+tensorflow>=2.20       # the saved models come from Keras 3.9 (.h5) and Keras 3.10 (.keras)
+keras>=3.10
+scikit-learn==1.6.1    # final_model.pkl and final_rf_model.pkl were pickled with 1.6.1
+scipy
+joblib
+matplotlib
+paho-mqtt              # only needed for connect_with_mqtt.ipynb

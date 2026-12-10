@@ -1,0 +1,23 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+tf_env/
+.env
+
+# Data (download it from Kaggle, see data/README.md)
+data/*
+!data/README.md
+
+# Collected samples from data_collection.ipynb
+pupil_dataset/
+test_pupil_dataset/
+extra_samples/
+*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
